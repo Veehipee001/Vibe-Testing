@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Test - Modern Responsive Web App</title>
+  <style>
+    /* Root variables for brand colors */
+    :root {
+      --pink-primary: #e91e63;
+      --pink-light: #f8bbd0;
+      --gray-dark: #333;
+      --gray-light: #f5f5f5;
+      --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Reset and base styles */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-family);
+      background-color: var(--gray-light);
+      color: var(--gray-dark);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: var(--pink-primary);
+      text-decoration: none;
+    }
+
+    a:focus,
+    button:focus {
+      outline: 3px solid var(--pink-primary);
+      outline-offset: 2px;
+    }
+
+    header {
+      background-color: white;
+      display: flex;
+      align-items: center;
+      padding: 0.5rem 1rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Minimalist logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--pink-primary);
+      user-select: none;
+    }
+
+    .logo svg {
+      width: 32px;
+      height: 32px;
+      margin-right: 0.5rem;
+      fill: var(--pink-primary);
+    }
+
+    nav {
+      margin-left: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav li {
+      font-weight: 600;
+    }
+
+    main {
+      flex-grow: 1;
+      padding: 1rem;
+      max-width: 900px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    h1, h2 {
+      color: var(--pink-primary);
+      margin-top: 0;
+    }
+
+    .motto {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--pink-primary);
+      text-align: center;
+      margin-top: 1rem;
+    }
+
+    /* Responsive layout */
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      header {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .logo {
+        margin-bottom: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo" aria-label="Test logo">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" role="img" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" stroke="none" />
+        <path d="M20 44 L44 20" stroke="white" stroke-width="6" stroke-linecap="round" />
+      </svg>
+      Test
+    </div>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#landing" tabindex="0">Landing</a></li>
+        <li><a href="#dashboard" tabindex="0">Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="landing" tabindex="-1" aria-labelledby="landing-title">
+      <h1 id="landing-title">Welcome to Test</h1>
+      <p class="motto">Keep Up</p>
+      <p>
+        This is the landing page of the Test web app. Experience a clean, modern, and responsive interface designed with pink as the primary brand color.
+      </p>
+    </section>
+    <section id="dashboard" tabindex="-1" aria-labelledby="dashboard-title">
+      <!-- <h2 id="dashboard-title">Dashboard</h2>
+      <p class="motto">Keep Up</p>
+      <p>
+        This is the dashboard section where you can add your app's main content and features.
+      </p>
+    </section>
+  </main>
+</body>
+</html> -->
